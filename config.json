@@ -1,0 +1,24 @@
+{
+  "protocol_version": 1,
+  "service_name": "Neutral Compute Pipeline",
+  "pipe_name": "\\\\.\\pipe\\neutral_compute_pipeline",
+  "socket_path": "state/neutral_compute_pipeline.sock",
+  "auth_key_file": "state/auth.key",
+  "pid_file": "state/pipeline.pid",
+  "log_file": "logs/pipeline.log",
+  "python_executable": "C:\\Program Files\\Python310\\python.exe",
+  "workers": [
+    {"worker_id": "gpu0", "backend": "cuda", "device_index": 0},
+    {"worker_id": "gpu1", "backend": "cuda", "device_index": 1}
+  ],
+  "cuda_memory_fraction": 0.80,
+  "cuda_warmup": true,
+  "max_pending_per_worker": 4,
+  "max_total_pending": 32,
+  "max_message_bytes": 1048576,
+  "max_job_bytes": 12884901888,
+  "default_timeout_seconds": 300,
+  "worker_start_timeout_seconds": 45,
+  "worker_restart_limit": 3,
+  "checksum_algorithm": "blake2b-128"
+}

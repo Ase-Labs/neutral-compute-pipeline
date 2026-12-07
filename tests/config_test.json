@@ -1,0 +1,23 @@
+{
+  "protocol_version": 1,
+  "service_name": "Neutral Compute Pipeline Test",
+  "pipe_name": "\\\\.\\pipe\\neutral_compute_pipeline_test",
+  "socket_path": "state/test_pipeline.sock",
+  "auth_key_file": "state/test_auth.key",
+  "pid_file": "state/test_pipeline.pid",
+  "log_file": "logs/test_pipeline.log",
+  "python_executable": "",
+  "workers": [
+    {"worker_id": "cpu0", "backend": "cpu"}
+  ],
+  "cuda_memory_fraction": 0.80,
+  "cuda_warmup": false,
+  "max_pending_per_worker": 2,
+  "max_total_pending": 8,
+  "max_message_bytes": 1048576,
+  "max_job_bytes": 268435456,
+  "default_timeout_seconds": 30,
+  "worker_start_timeout_seconds": 15,
+  "worker_restart_limit": 1,
+  "checksum_algorithm": "blake2b-128"
+}

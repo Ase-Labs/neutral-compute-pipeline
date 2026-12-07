@@ -1,0 +1,38 @@
+# Python-Cache und Build-Artefakte
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.eggs/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtuelle Umgebungen
+.venv/
+venv/
+env/
+
+# Laufzeitdaten der Pipeline (Schlüssel, PID, Socket, Logs)
+logs/*
+!logs/.keep
+state/*
+!state/.keep
+tests/logs/
+tests/state/
+*.key
+*.pid
+*.sock
+*.log
+
+# Lokale Datenbanken
+*.db
+*.sqlite
+*.sqlite3
+
+# Editor/OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
